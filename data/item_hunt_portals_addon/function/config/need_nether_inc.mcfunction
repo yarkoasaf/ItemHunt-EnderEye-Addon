@@ -1,0 +1,2 @@
+scoreboard players add need_nether item_hunt_portals 1
+function item_hunt_portals_addon:config/open

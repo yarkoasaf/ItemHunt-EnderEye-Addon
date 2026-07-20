@@ -1,6 +1,6 @@
 {
     "pack": {
         "pack_format": 48,
-        "description": "Item Hunt addon: bloquea el craft de ojos de ender y avisa a Item Hunt."
+        "description": "Item Hunt addon: Portals - bloquea la entrada a Nether/End segun tus puntos de Item Hunt."
     }
 }
