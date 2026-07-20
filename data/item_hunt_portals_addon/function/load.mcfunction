@@ -22,8 +22,8 @@ scoreboard objectives add ph_haspos dummy
 execute unless score block_nether item_hunt_portals matches -2147483648.. run scoreboard players set block_nether item_hunt_portals 1
 execute unless score block_end item_hunt_portals matches -2147483648.. run scoreboard players set block_end item_hunt_portals 1
 # need_nether / need_end: puntos NECESARIOS. Se entra con MAS de este valor.
-execute unless score need_nether item_hunt_portals matches -2147483648.. run scoreboard players set need_nether item_hunt_portals 10
-execute unless score need_end item_hunt_portals matches -2147483648.. run scoreboard players set need_end item_hunt_portals 20
+execute unless score need_nether item_hunt_portals matches -2147483648.. run scoreboard players set need_nether item_hunt_portals 20
+execute unless score need_end item_hunt_portals matches -2147483648.. run scoreboard players set need_end item_hunt_portals 40
 # mode_nether / mode_end: 1 = Por Jugador, 2 = Al menos un Jugador. Default Por Jugador.
 execute unless score mode_nether item_hunt_portals matches -2147483648.. run scoreboard players set mode_nether item_hunt_portals 1
 execute unless score mode_end item_hunt_portals matches -2147483648.. run scoreboard players set mode_end item_hunt_portals 1
